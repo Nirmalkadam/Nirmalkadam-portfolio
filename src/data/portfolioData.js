@@ -172,7 +172,9 @@ export const projects = [
 ]
 
 export const certifications = [
-  { name: "CCNA", issuer: "Cisco", valid: "Valid until Dec 2028", color: "#22d3ee", icon: "🌐", badge: "Expert" },
+  { name: "Cisco Certified Network Associate (CCNA) 200-301", issuer: "Cisco", valid: "Valid until Dec 2028", color: "#22d3ee", icon: "🌐", badge: "Expert" },
+  { name: "Cisco Certified AI Technical Practitioner (810-110 AITECH)", issuer: "Cisco", valid: "Valid until May 2029", color: "#22d3ee", icon: "🤖", badge: "Practitioner" },
+  { name: "Automating Networks Using Cisco Platforms 200-901 (DevNet)", issuer: "Cisco", valid: "Valid until May 2029", color: "#22d3ee", icon: "🧑‍💻", badge: "practitioner-level (Associate) certification" },
   { name: "AWS Cloud Practitioner", issuer: "Amazon Web Services", valid: "Certified", color: "#ff9900", icon: "☁️", badge: "Foundation" },
   { name: "AWS Solutions Architect", issuer: "Amazon Web Services", valid: "Certified", color: "#ff9900", icon: "☁️", badge: "Associate" },
   { name: "AWS Developer", issuer: "Amazon Web Services", valid: "Certified", color: "#ff9900", icon: "☁️", badge: "Associate" },
